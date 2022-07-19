@@ -1,11 +1,11 @@
 ## Q&A:
 
 #### Q: How is music found? (process)
-1. The script connects to Lidarr to pull artist list. 
-1. The connects to "https://musicbrainz.org" or a mirror (if configured) and pulls every release for each artist in your Lidarr instance and caches the data locally (only updates cache as needed).
-1. The script will pull your monitored/wanted album list out of Lidarr and begin processing it. 
-1. When processing a wanted album, it will first look in the local cache to see if a Album URL for an online resource is already attached to the particular album. If found, it will use that link to process the download. If it is not found, it will attempt a fuzzy match search and download the first match it finds.
+1. The script will pull your monitored albums via the missing/cutoff list from Lidarr and begin processing it. 
+1. When processing a missing/cutoff list album, it search both clients (Tidal first, then Deezer) for the album as a explicit release first, then clean release. If an album is not found using the pulled services Artist album list, it will then perform a fuzzy search for explicit releases, then clean releases for the album URL. If all 4 of the searches fail, it will connect to Musicbrainz.org to see if a URL is attached to a release that directly points to the album on the service and will use that to execute the download.
 1. If URL found, download the requested files, if not found, log it in the "/config/extended/logs/downloaded/notfound" folder
+1. Add replaygain tags if enabled
+1. Tag files with beets if enabled
 1. Notify Lidarr to scan and import the completed download
 
 #### Q: How are music files named?
