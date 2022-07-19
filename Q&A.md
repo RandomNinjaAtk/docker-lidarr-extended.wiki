@@ -5,7 +5,7 @@
 1. The connects to "https://musicbrainz.org" or a mirror (if configured) and pulls every release for each artist in your Lidarr instance and caches the data locally (only updates cache as needed).
 1. The script will pull your monitored/wanted album list out of Lidarr and begin processing it. 
 1. When processing a wanted album, it will first look in the local cache to see if a Album URL for an online resource is already attached to the particular album. If found, it will use that link to process the download. If it is not found, it will attempt a fuzzy match search and download the first match it finds.
-1. If URL found, download the requested files, if not found, log it in the "notfound.log" file
+1. If URL found, download the requested files, if not found, log it in the "/config/extended/logs/downloaded/notfound" folder
 1. Notify Lidarr to scan and import the completed download
 
 #### Q: How are music files named?
