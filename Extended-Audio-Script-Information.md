@@ -17,6 +17,9 @@ Musicbrainz (https://musicbrainz.org) is a community managed database, while not
 #### Q: Why should I spend time updating Musicbrainz?
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with new albums and User2 does the same thing for their favorite artist. Now both users can download music for both artists as a result of both putting in a little effort.
 
+#### Q: I see my missing music in [Discogs](https://www.discogs.com/) but seems complicated to add it to [MusicBrainz](https://musicbrainz.org/). Any suggestions?
+To make it simpler it is recommended to install [Greasemonkey](https://www.greasespot.net/) to your browser, then install the Greasemonkey plugin for [Discord import to MusicBrains](https://github.com/murdos/musicbrainz-userscripts#discogs_importer).
+
 #### Q: How do I import the Music into Lidarr?
 Lidarr is automatically notified and will import files if it matches a release using its internal matching engine.
 
