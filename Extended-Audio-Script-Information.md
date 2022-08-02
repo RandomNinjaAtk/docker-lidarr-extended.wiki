@@ -23,7 +23,7 @@ To make it simpler, it is recommended to install [Greasemonkey](https://www.grea
 #### Q: I see my missing music in [Deezer](https://www.deezer.com/) but it seems complicated to add it to [MusicBrainz](https://musicbrainz.org/). Any suggestions?
 To make it simpler, it is recommended to install [Greasemonkey](https://www.greasespot.net/) to your browser, then install the Greasemonkey plugin for [Deezer import to MusicBrains](https://github.com/murdos/musicbrainz-userscripts#-import-deezer-releases-into-musicbrainz). 
 
-#### Q: I see my missing music on a different site but it seems complicated to add it to [MusicBrainz](https://musicbrainz.org/). Any suggestions?
+#### Q: I see my missing music on a different site, any suggestions for that?
 Check to see if there is a Greasemonkey plugin for your music site [here](https://github.com/murdos/musicbrainz-userscripts). If there is then, you can install [Greasemonkey](https://www.greasespot.net/) to your browser, and use the script for your music site.
 
 #### Q: How do I import the Music into Lidarr?
