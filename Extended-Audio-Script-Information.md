@@ -8,6 +8,9 @@
 1. Tag files with beets if enabled
 1. Notify Lidarr to scan and import the completed download
 
+#### Q: How are albums rejected? 
+https://github.com/RandomNinjaAtk/docker-lidarr-extended/issues/53#issuecomment-1219955593
+
 #### Q: How are music files named?
 The naming is completely controlled by your Lidarr configuration upon successful import
 
