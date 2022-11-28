@@ -24,7 +24,7 @@ Musicbrainz (https://musicbrainz.org) is a community managed database, while not
 Updating Musicbrainz means you are helping the world! If everyone in the community spent a small amount of time updating the database with the Music Videos. Then everyone in the community would benefit from those updates. IE: User1 updates their favorite artist with Videos and User2 does the same thing for their favorite artist. Now both users can download music videos for both artists as a result of both putting in a little effort.
 
 #### Q: How do I import the Music Videos into Plex:
-See "Configure Local Media Assets Agent" on this page: https://support.plex.tv/articles/205568377-adding-local-artist-and-music-videos/
+See "Global Music Videos Folder" on this page: https://support.plex.tv/articles/205568377-adding-local-artist-and-music-videos/
 
 #### Q: How do I import the Music Videos into kodi:
 For information on Kodi, see here: https://kodi.wiki/view/Music_videos
